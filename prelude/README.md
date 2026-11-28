@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="Prelude_ One-Tap AR Intelligence" src="https://github.com/user-attachments/assets/5fb73004-d61f-4cdd-8582-79df95ebc1b2" />
 # Prelude
 
 **The brief before your next meeting — on Even Realities G2.**
