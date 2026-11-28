@@ -201,6 +201,32 @@ npm run video          # re-cut the demo from the deployed app
 No secrets required. With none set, the app runs in `demo` mode with fixtures and says so in the
 header — the demo never depends on a credential.
 
+## What existed before this build
+
+The hackathon rules ask for this to be disclosed in the README, so here it is plainly. Everything in
+`prelude/` was written during the build week (23–29 November 2026) **except** the following, which existed
+before it:
+
+| Pre-existing | What it is | What we wrote |
+|---|---|---|
+| `@evenrealities/even_hub_sdk` 0.0.16 | official Even Hub SDK | all usage: event translation, gesture gating, containers, the controller |
+| `@evenrealities/evenhub-cli` 0.2.0 | official Even tooling | `scripts/build-plugin.mjs`, `scripts/gate.mjs`, `scripts/vercel-admin.mjs` |
+| Next.js 16.4.6, React 19, three.js, drei | open-source libraries | all application code |
+| Notion, Resend, Exa, Neon APIs | third-party services | the adapters behind one interface |
+| The hardware findings in `maticsh/matic-even` | public write-up of G2 input timing | the gates and constants cite it; no code copied |
+| `alirezarezvani/claude-skills` | third-party skill pack installed during the event | not shipped in any bundle; gitignored |
+
+No code from another hackathon project was copied. The `scripts/` probes (`layout-check`, `route-probe`,
+`plugin-e2e`, `verify-all`, `demo-video`) were written during the build week to verify this submission.
+
+## No committed secrets
+
+The repository contains **no API keys or secrets**. `prelude/.env.example` lists variable names with empty
+values; the real values live only in an untracked `.env.local`. Each integration degrades to demo fixtures
+when its key is absent, which is why the live deployment runs in `demo` mode with no credentials.
+
+---
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
